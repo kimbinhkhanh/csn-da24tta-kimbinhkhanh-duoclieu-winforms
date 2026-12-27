@@ -80,5 +80,5 @@ Phím tắt: `Ctrl+S` lưu, `Ctrl+F` tìm, `Esc` nhập mới, `F5` tải lại.
 - MSSV: 110124092
 - Lớp: DA24TTA
 - Email: binhkhanh572@gmail.com
-- Điện thoại: DIEN_SO_DIEN_THOAI
+- Điện thoại: 0814256932
 - Giảng viên hướng dẫn: TS. Nguyễn Trần Diễm Hạnh
